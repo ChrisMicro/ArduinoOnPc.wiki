@@ -1,8 +1,5 @@
-# how to get the submodules if they are missing in the repo?
+at the moment there are 2 versions of ArduinoOnPc
 
-```
-git submodule init 
-git submodule updates
-```
-
+* graphics using X11
+* graphics using SDL2
 
